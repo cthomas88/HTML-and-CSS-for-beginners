@@ -1,138 +1,193 @@
-  ul {
-    list-style-type: none;
-    margin: 0;
-    padding: 0;
+/* General Reset and Structure */
+* {
+  box-sizing: border-box;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+li {
+  display: inline-block;
+  text-align: center;
+  margin-left: 5%;
+  margin-right: 5%;
+}
+
+body, html {
+  background-color: #F6F4EF;
+  height: 100%;
+  margin: 0;
+  width: 100%;
+  overflow-x: hidden;
+  font-family: 'Old Standard TT', serif;
+}
+
+#wrapper {
+  width: 100%;
+}
+
+/* Header */
+.main_header {
+  text-align: center;
+  background-color: floralwhite;
+  padding: 2%;
+  color: #51442A;
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+/* Navigation Bar */
+.nav_bar {
+  width: 100%;
+  text-align: center;
+  background-color: floralwhite;
+  padding-bottom: 3%;
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+nav ul li a {
+  color: #F1DFBD;
+  text-decoration: none;
+  transition: color 0.3s ease-in-out, text-decoration 0.3s ease-in-out;
+}
+
+nav ul li a:hover {
+  color: #614715;
+  text-decoration: overline;
+}
+
+/* Sections */
+.section_1, .section_2 {
+  background-color: floralwhite;
+  width: 45%;
+  text-align: left;
+  margin: 1%;
+  border: 2px solid #51442A;
+  padding: 1%;
+  animation: fadeInUp 1s ease-in-out;
+}
+
+.section_1 {
+  float: left;
+}
+
+.section_2 {
+  float: right;
+}
+
+/* Clearfix after floated elements */
+.photo_gallery {
+  clear: both;
+  background-color: floralwhite;
+  margin: 2% auto;
+  width: 90%;
+  text-align: center;
+  padding: 1%;
+  border: 2px solid #51442A;
+  animation: fadeInUp 1s ease-in-out;
+}
+
+.section_3 {
+  text-align: center;
+  padding: 2%;
+  color: #51442A;
+  width: 100%;
+  text-decoration: underline;
+  animation: fadeIn 2s ease-in-out;
+}
+
+/* Star Wars Animation */
+.section_3_container {
+  perspective: 400px;
+  height: 300px;
+  overflow: hidden;
+  position: relative;
+}
+
+.star_wars {
+  color: #51442A;
+  font-size: 24px;
+  width: 60%;
+  margin: 0 auto;
+  text-align: center;
+  position: absolute;
+  bottom: -100%;
+  animation: crawl 25s linear infinite;
+  transform-origin: 50% 100%;
+}
+
+@keyframes crawl {
+  0% {
+    bottom: -100%;
+    transform: rotateX(20deg) translateZ(0);
+    opacity: 1;
+  }
+  100% {
+    bottom: 100%;
+    transform: rotateX(20deg) translateZ(-500px);
+    opacity: 0;
+  }
+}
+
+/* Footer */
+.footer {
+  position: relative;
+  padding: 1rem;
+  background-color: floralwhite;
+  text-align: center;
+  clear: both;
+  animation: fadeIn 2s ease-in-out;
+}
+
+img {
+  vertical-align: middle;
+  max-width: 100%;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ------------------------------
+   ✅ Responsive Design
+------------------------------ */
+
+@media (max-width: 768px) {
+  nav ul li {
+    display: block;
+    margin: 10px 0;
   }
 
-  li {
-    display: inline-block;
-    text-align: center;
-    margin-left: 5%;
-    margin-right: 5%;
-  }
-
-  body, html {
-    background-color: #F6F4EF;
-    height: 100%;
-    margin: 0;
-    width: 100%;
-    overflow-x: hidden;
-  } 
-
-  #wrapper {
-    width: 100%;
-    height: 100%;
-  }
-
-  .nav_bar {
-    width: 100%;
-    text-align: center;
-    background-color: floralwhite;
-    padding-bottom: 3%;
-  }
-
-  .main_header {
-    text-align: center;
-    background-color: floralwhite;
-    padding: 2%;
-    font-family: 'Old Standard TT', serif;
-    color: #51442A;
-    width: 100%;
-  }
-
-  a:link {
-    color: #F1DFBD;
-    text-decoration: none;
-  }
-  a:visited {
-    color: #F1DFBD;
-    text-decoration: none;
-  }
-
-  a:hover {
-    color: #614715;
-    text-decoration: overline;
-  }
-  a:active {
-    color: #614715;
-    text-decoration: none;
-  }
-
-  .section_1 {
-    background-color: floralwhite;
-    width: 45%;
-    float: left;
-    text-align: left;
-    margin: 1%;
-    border-style: solid;
-    border-width: 2px;
-    border-color: #51442A;
-    padding: 1%;
-  }
-
-  .second_header {
-    text-align: center;
-    font-family: 'Old Standard TT', serif;
-    color: #51442A;
-  }
-
-  .section_2 {
-    background-color: floralwhite;
-    width: 45%;
-    float: right;
-    text-align: left;
-    margin: 1%;
-    border-style: solid;
-    border-width: 2px;
-    border-color: #51442A;
-    padding: 1%;
-  }
-
-  .third_header {
-    text-align: center;
-    font-family: 'Old Standard TT', serif;
-    color: #51442A;
-  }
-
-  .section_3 {
-    text-align: center;
-    padding: 2%;
-    font-family: 'Old Standard TT', serif;
-    color: #51442A;
-    width: 100%;
-    text-decoration: underline;
+  .section_1, .section_2 {
+    float: none;
+    width: 90%;
+    margin: 2% auto;
   }
 
   .star_wars {
-    text-align: center;
-    margin: 3%;
-    font-size: 24px;
-    color: #51442A;
-  }
-
-  .footer {
-    position: relative;
-    right: 0;
-    bottom: 0;
-    left: 0;
-    padding: 1rem;
-    background-color: floralwhite;
-    text-align: center;
-    clear: both;
-  }
-
-  img {
-    vertical-align: middle;
-  }
-
-  /*.social_icons {
-    float: right;
+    font-size: 18px;
+    width: 90%;
   }
 
   .photo_gallery {
-    
+    width: 90%;
   }
 
-  .photo_gallery:hover {
+  .footer {
+    font-size: 14px;
+  }
 
-  } /*
+  .social_icons img {
+    width: 32px;
+    height: 32px;
+  }
+}
