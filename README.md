@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Welcome to my repo, focused on pure HTML and CSS. Here you can play with HTML and CSS to create a simple page, allowing you to practise with the foundations of coding and web development. This is about easing your way into the world of code and programming, for those who have little to no experience.
+Welcome to my repo, focused on pure HTML and CSS. Here you can play with HTML and CSS to create a simple page, allowing you to practice with the foundations of coding and web development. This is about easing your way into the world of code and programming, for those who have little to no experience.
 
 ## What is HTML?
 
@@ -23,11 +23,11 @@ CSS stands for cascading style sheet and allows you to add style, colors, boarde
 - Push the changes to your repository on GitHub
 - Submit a Pull Request to have your changes contributed to the main repo
 
-Fork the repo to your own account, then clone the repository to your own computer. It is best practise to create your changes on your own branch, which I will merge with the maste if successful. From there, edit the files, adding one new feature per commit to the webpage or styling - be imaginative, and use code and syntax that you are new to, push yourself out of your comfort zone. Try new things.
+Fork the repo to your own account, then clone the repository to your own computer. It is best practice to create your changes on your own branch, which I will merge with the master if successful. From there, edit the files, adding one new feature per commit to the webpage or styling - be imaginative, and use code and syntax that you are new to, push yourself out of your comfort zone. Try new things.
 
 ## Aims
 
-The aim here is to allow those who are new to computer code and web development, to come together and practise their skills and newly aquired understanding in a friendly, judge-free environment. Here, we are all beginners. I will help and offer advice to those submitting pull requests or those with questions. 
+The aim here is to allow those who are new to computer code and web development, to come together and practice their skills and newly acquired understanding in a friendly, judge-free environment. Here, we are all beginners. I will help and offer advice to those submitting pull requests or those with questions. 
 
 Contributing here will also allow your GitHub profile to appear more engaging, and is perfect for those starting out in using GitHub and making contributions. 
 
